@@ -1,0 +1,497 @@
+[
+  {
+    "name": "RouletteTable",
+    "url": "https://images.pexels.com/photos/4677402/pexels-photo-4677402.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Close-up casino roulette table with chips and cards",
+    "maxBet": 15,
+    "minBet": 5,
+    "winnningMultiplier": 3,
+    "chanceOfWinning": 0.75
+  },
+  {
+    "name": "PokerCards",
+    "url": "https://images.pexels.com/photos/279009/pexels-photo-279009.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Playing cards deck for poker",
+    "maxBet": 12,
+    "minBet": 3,
+    "winnningMultiplier": 2,
+    "chanceOfWinning": 0.62
+  },
+  {
+    "name": "PokerChips",
+    "url": "https://images.pexels.com/photos/105470/pexels-photo-105470.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Stack of colorful poker chips",
+    "maxBet": 18,
+    "minBet": 7,
+    "winnningMultiplier": 4,
+    "chanceOfWinning": 0.88
+  },
+  {
+    "name": "MoneyChips",
+    "url": "https://images.pexels.com/photos/269630/pexels-photo-269630.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Poker chips with cards and dice",
+    "maxBet": 20,
+    "minBet": 4,
+    "winnningMultiplier": 1,
+    "chanceOfWinning": 0.45
+  },
+  {
+    "name": "SlotMachine",
+    "url": "https://images.pexels.com/photos/3021120/pexels-photo-3021120.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Row of slot machines in casino",
+    "maxBet": 14,
+    "minBet": 6,
+    "winnningMultiplier": 5,
+    "chanceOfWinning": 0.33
+  },
+  {
+    "name": "AceSpades",
+    "url": "https://images.pexels.com/photos/163036/pexels-photo-163036.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Ace of spades playing card",
+    "maxBet": 16,
+    "minBet": 8,
+    "winnningMultiplier": 3,
+    "chanceOfWinning": 0.71
+  },
+  {
+    "name": "ColorfulChips",
+    "url": "https://images.pexels.com/photos/6963321/pexels-photo-6963321.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Person holding poker chips",
+    "maxBet": 11,
+    "minBet": 5,
+    "winnningMultiplier": 2,
+    "chanceOfWinning": 0.56
+  },
+  {
+    "name": "SlotLever",
+    "url": "https://images.pexels.com/photos/3678384/pexels-photo-3678384.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Deck of cards with poker chips",
+    "maxBet": 19,
+    "minBet": 3,
+    "winnningMultiplier": 4,
+    "chanceOfWinning": 0.29
+  },
+  {
+    "name": "DiceRoll",
+    "url": "https://images.pexels.com/photos/1111597/pexels-photo-1111597.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Person throwing dice",
+    "maxBet": 13,
+    "minBet": 9,
+    "winnningMultiplier": 1,
+    "chanceOfWinning": 0.64
+  },
+  {
+    "name": "BlackjackHand",
+    "url": "https://images.pexels.com/photos/164639/pexels-photo-164639.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Blackjack bet with cards",
+    "maxBet": 17,
+    "minBet": 4,
+    "winnningMultiplier": 5,
+    "chanceOfWinning": 0.82
+  },
+  {
+    "name": "GoldTokens",
+    "url": "https://images.pexels.com/photos/7594376/pexels-photo-7594376.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Hand holding red poker chips",
+    "maxBet": 10,
+    "minBet": 6,
+    "winnningMultiplier": 3,
+    "chanceOfWinning": 0.47
+  },
+  {
+    "name": "NeonCasino",
+    "url": "https://images.pexels.com/photos/32517203/pexels-photo-32517203.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Businessman in casino interior",
+    "maxBet": 15,
+    "minBet": 7,
+    "winnningMultiplier": 2,
+    "chanceOfWinning": 0.91
+  },
+  {
+    "name": "RoyalFlush",
+    "url": "https://images.pexels.com/photos/2508565/pexels-photo-2508565.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Circle of playing cards",
+    "maxBet": 18,
+    "minBet": 5,
+    "winnningMultiplier": 4,
+    "chanceOfWinning": 0.22
+  },
+  {
+    "name": "VintageSlot",
+    "url": "https://images.pexels.com/photos/7594128/pexels-photo-7594128.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Roulette table in casino interior",
+    "maxBet": 12,
+    "minBet": 8,
+    "winnningMultiplier": 1,
+    "chanceOfWinning": 0.67
+  },
+  {
+    "name": "RouletteSpin",
+    "url": "https://images.pexels.com/photos/6664249/pexels-photo-6664249.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Close up of spinning roulette wheel",
+    "maxBet": 20,
+    "minBet": 3,
+    "winnningMultiplier": 5,
+    "chanceOfWinning": 0.38
+  },
+  {
+    "name": "ShuffledCards",
+    "url": "https://images.pexels.com/photos/3279695/pexels-photo-3279695.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "People playing poker",
+    "maxBet": 14,
+    "minBet": 4,
+    "winnningMultiplier": 3,
+    "chanceOfWinning": 0.76
+  },
+  {
+    "name": "DiceSeven",
+    "url": "https://images.pexels.com/photos/33968/pexels-photo-33968.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Five dice on table",
+    "maxBet": 16,
+    "minBet": 6,
+    "winnningMultiplier": 2,
+    "chanceOfWinning": 0.53
+  },
+  {
+    "name": "CasinoInterior",
+    "url": "https://images.pexels.com/photos/7594372/pexels-photo-7594372.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Players at roulette table",
+    "maxBet": 11,
+    "minBet": 9,
+    "winnningMultiplier": 4,
+    "chanceOfWinning": 0.84
+  },
+  {
+    "name": "HighPoker",
+    "url": "https://images.pexels.com/photos/2130678/pexels-photo-2130678.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Blackjack game scene",
+    "maxBet": 19,
+    "minBet": 5,
+    "winnningMultiplier": 1,
+    "chanceOfWinning": 0.31
+  },
+  {
+    "name": "SlotRow",
+    "url": "https://images.pexels.com/photos/3279690/pexels-photo-3279690.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Men at casino table",
+    "maxBet": 13,
+    "minBet": 7,
+    "winnningMultiplier": 5,
+    "chanceOfWinning": 0.69
+  },
+  {
+    "name": "RouletteLayout",
+    "url": "https://images.pexels.com/photos/2600214/pexels-photo-2600214.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Las Vegas signage",
+    "maxBet": 17,
+    "minBet": 3,
+    "winnningMultiplier": 3,
+    "chanceOfWinning": 0.44
+  },
+  {
+    "name": "SpinningBall",
+    "url": "https://images.pexels.com/photos/7594395/pexels-photo-7594395.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Person losing bets on roulette",
+    "maxBet": 15,
+    "minBet": 8,
+    "winnningMultiplier": 2,
+    "chanceOfWinning": 0.87
+  },
+  {
+    "name": "TexasChips",
+    "url": "https://images.pexels.com/photos/5821029/pexels-photo-5821029.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Person holding neon sign",
+    "maxBet": 10,
+    "minBet": 4,
+    "winnningMultiplier": 4,
+    "chanceOfWinning": 0.26
+  },
+  {
+    "name": "CardDealer",
+    "url": "https://images.pexels.com/photos/20502040/pexels-photo-20502040.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Person throwing dice",
+    "maxBet": 18,
+    "minBet": 6,
+    "winnningMultiplier": 1,
+    "chanceOfWinning": 0.72
+  },
+  {
+    "name": "ClayPoker",
+    "url": "https://images.pexels.com/photos/17370334/pexels-photo-17370334.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Woman posing in casino",
+    "maxBet": 12,
+    "minBet": 5,
+    "winnningMultiplier": 5,
+    "chanceOfWinning": 0.59
+  },
+  {
+    "name": "BlackjackTable",
+    "url": "https://images.pexels.com/photos/1111597/pexels-photo-1111597.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Four dice in air",
+    "maxBet": 20,
+    "minBet": 7,
+    "winnningMultiplier": 3,
+    "chanceOfWinning": 0.41
+  },
+  {
+    "name": "WinBlackjack",
+    "url": "https://images.pexels.com/photos/6664249/pexels-photo-6664249.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Casino roulette close up",
+    "maxBet": 14,
+    "minBet": 9,
+    "winnningMultiplier": 2,
+    "chanceOfWinning": 0.83
+  },
+  {
+    "name": "SnakeEyesDice",
+    "url": "https://images.pexels.com/photos/3021120/pexels-photo-3021120.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Slot machines row",
+    "maxBet": 16,
+    "minBet": 3,
+    "winnningMultiplier": 4,
+    "chanceOfWinning": 0.27
+  },
+  {
+    "name": "JackpotSlot",
+    "url": "https://images.pexels.com/photos/7594128/pexels-photo-7594128.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Luxurious casino roulette interior",
+    "maxBet": 11,
+    "minBet": 8,
+    "winnningMultiplier": 1,
+    "chanceOfWinning": 0.65
+  },
+  {
+    "name": "NeonEntrance",
+    "url": "https://images.pexels.com/photos/4677402/pexels-photo-4677402.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Casino table close up",
+    "maxBet": 19,
+    "minBet": 4,
+    "winnningMultiplier": 5,
+    "chanceOfWinning": 0.36
+  },
+  {
+    "name": "GlowingSign",
+    "url": "https://images.pexels.com/photos/279009/pexels-photo-279009.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Poker playing cards deck",
+    "maxBet": 13,
+    "minBet": 6,
+    "winnningMultiplier": 3,
+    "chanceOfWinning": 0.78
+  },
+  {
+    "name": "LuxLobby",
+    "url": "https://images.pexels.com/photos/105470/pexels-photo-105470.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Game chips for poker",
+    "maxBet": 17,
+    "minBet": 5,
+    "winnningMultiplier": 2,
+    "chanceOfWinning": 0.52
+  },
+  {
+    "name": "CasinoBar",
+    "url": "https://images.pexels.com/photos/269630/pexels-photo-269630.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Playing card and poker chips with dices",
+    "maxBet": 10,
+    "minBet": 7,
+    "winnningMultiplier": 4,
+    "chanceOfWinning": 0.89
+  },
+  {
+    "name": "CocktailCounter",
+    "url": "https://images.pexels.com/photos/6963321/pexels-photo-6963321.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Person holding poker chips at table",
+    "maxBet": 15,
+    "minBet": 9,
+    "winnningMultiplier": 1,
+    "chanceOfWinning": 0.34
+  },
+  {
+    "name": "MartiniCasino",
+    "url": "https://images.pexels.com/photos/7594376/pexels-photo-7594376.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Hand holding red poker chips on roulette",
+    "maxBet": 18,
+    "minBet": 3,
+    "winnningMultiplier": 5,
+    "chanceOfWinning": 0.66
+  },
+  {
+    "name": "ChampagneWins",
+    "url": "https://images.pexels.com/photos/3678384/pexels-photo-3678384.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Deck of playing cards with poker chips",
+    "maxBet": 12,
+    "minBet": 4,
+    "winnningMultiplier": 3,
+    "chanceOfWinning": 0.48
+  },
+  {
+    "name": "ShowLights",
+    "url": "https://images.pexels.com/photos/1111597/pexels-photo-1111597.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Person about to catch four dices",
+    "maxBet": 20,
+    "minBet": 6,
+    "winnningMultiplier": 2,
+    "chanceOfWinning": 0.81
+  },
+  {
+    "name": "PerformerFloor",
+    "url": "https://images.pexels.com/photos/164639/pexels-photo-164639.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Black jack bet with cards",
+    "maxBet": 14,
+    "minBet": 8,
+    "winnningMultiplier": 4,
+    "chanceOfWinning": 0.39
+  },
+  {
+    "name": "BrightFloor",
+    "url": "https://images.pexels.com/photos/2508565/pexels-photo-2508565.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Playing cards on white surface",
+    "maxBet": 16,
+    "minBet": 5,
+    "winnningMultiplier": 1,
+    "chanceOfWinning": 0.73
+  },
+  {
+    "name": "CrowdedArea",
+    "url": "https://images.pexels.com/photos/7594372/pexels-photo-7594372.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Players placing bets on roulette table",
+    "maxBet": 11,
+    "minBet": 7,
+    "winnningMultiplier": 5,
+    "chanceOfWinning": 0.55
+  },
+  {
+    "name": "BaccaratDealer",
+    "url": "https://images.pexels.com/photos/2130678/pexels-photo-2130678.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Blackjack studio photo",
+    "maxBet": 19,
+    "minBet": 3,
+    "winnningMultiplier": 3,
+    "chanceOfWinning": 0.86
+  },
+  {
+    "name": "ChipPatterns",
+    "url": "https://images.pexels.com/photos/3279690/pexels-photo-3279690.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Business attire at casino table",
+    "maxBet": 13,
+    "minBet": 9,
+    "winnningMultiplier": 2,
+    "chanceOfWinning": 0.42
+  },
+  {
+    "name": "LightReflections",
+    "url": "https://images.pexels.com/photos/2600214/pexels-photo-2600214.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Las Vegas signage at night",
+    "maxBet": 17,
+    "minBet": 4,
+    "winnningMultiplier": 4,
+    "chanceOfWinning": 0.68
+  },
+  {
+    "name": "VegasStripNight",
+    "url": "https://images.pexels.com/photos/7594395/pexels-photo-7594395.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Person loosing bets in roulette table",
+    "maxBet": 10,
+    "minBet": 6,
+    "winnningMultiplier": 1,
+    "chanceOfWinning": 0.32
+  },
+  {
+    "name": "CasinoTower",
+    "url": "https://images.pexels.com/photos/5821029/pexels-photo-5821029.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Neon sign in hand",
+    "maxBet": 15,
+    "minBet": 8,
+    "winnningMultiplier": 5,
+    "chanceOfWinning": 0.77
+  },
+  {
+    "name": "WaterShow",
+    "url": "https://images.pexels.com/photos/20502040/pexels-photo-20502040.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "A person throwing dice",
+    "maxBet": 18,
+    "minBet": 5,
+    "winnningMultiplier": 3,
+    "chanceOfWinning": 0.49
+  },
+  {
+    "name": "IndoorWaterfall",
+    "url": "https://images.pexels.com/photos/17370334/pexels-photo-17370334.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Woman posing in casino interior",
+    "maxBet": 12,
+    "minBet": 7,
+    "winnningMultiplier": 2,
+    "chanceOfWinning": 0.85
+  },
+  {
+    "name": "VIPRoom",
+    "url": "https://images.pexels.com/photos/1111597/pexels-photo-1111597.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Dices in motion",
+    "maxBet": 20,
+    "minBet": 3,
+    "winnningMultiplier": 4,
+    "chanceOfWinning": 0.37
+  },
+  {
+    "name": "PokerSuite",
+    "url": "https://images.pexels.com/photos/6664249/pexels-photo-6664249.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Close up shot of casino roulette",
+    "maxBet": 14,
+    "minBet": 9,
+    "winnningMultiplier": 1,
+    "chanceOfWinning": 0.63
+  },
+  {
+    "name": "HighStakesBaccarat",
+    "url": "https://images.pexels.com/photos/3021120/pexels-photo-3021120.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Bright slot machines in casino",
+    "maxBet": 16,
+    "minBet": 4,
+    "winnningMultiplier": 5,
+    "chanceOfWinning": 0.28
+  },
+  {
+    "name": "GoldDice",
+    "url": "https://images.pexels.com/photos/7594128/pexels-photo-7594128.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Roulette table inside casino",
+    "maxBet": 11,
+    "minBet": 6,
+    "winnningMultiplier": 3,
+    "chanceOfWinning": 0.74
+  },
+  {
+    "name": "LuxWatchPoker",
+    "url": "https://images.pexels.com/photos/4677402/pexels-photo-4677402.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Casino table in close-up view",
+    "maxBet": 19,
+    "minBet": 8,
+    "winnningMultiplier": 2,
+    "chanceOfWinning": 0.51
+  },
+  {
+    "name": "CigarLounge",
+    "url": "https://images.pexels.com/photos/279009/pexels-photo-279009.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Detailed playing cards deck",
+    "maxBet": 13,
+    "minBet": 5,
+    "winnningMultiplier": 4,
+    "chanceOfWinning": 0.88
+  },
+  {
+    "name": "VelvetRope",
+    "url": "https://images.pexels.com/photos/105470/pexels-photo-105470.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Poker game chips",
+    "maxBet": 17,
+    "minBet": 7,
+    "winnningMultiplier": 1,
+    "chanceOfWinning": 0.35
+  },
+  {
+    "name": "SecurityDoor",
+    "url": "https://images.pexels.com/photos/269630/pexels-photo-269630.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "description": "Poker chips and playing card with dices",
+    "maxBet": 10,
+    "minBet": 3,
+    "winnningMultiplier": 5,
+    "chanceOfWinning": 0.70
+  }
+]
