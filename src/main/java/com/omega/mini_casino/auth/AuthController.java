@@ -28,9 +28,9 @@ public class AuthController {
     @PostMapping("/login")
     public ResponseEntity<ApiResponse<LoginResponse>> login(@RequestBody LoginRequest loginReq) {
 
-        Authentication authentication = authenticationManager.authenticate(
-            new UsernamePasswordAuthenticationToken(loginReq.getUsername(), loginReq.getPassword())
-        );
+        Authentication authentication =
+                authenticationManager.authenticate(new UsernamePasswordAuthenticationToken(
+                        loginReq.getUsername(), loginReq.getPassword()));
 
         SecurityContextHolder.getContext().setAuthentication(authentication);
         String username = authentication.getName();
@@ -38,19 +38,15 @@ public class AuthController {
 
         LoginResponse loginRes = new LoginResponse(username, token);
 
-        return ResponseEntity.status(HttpStatus.OK).body(
-            ApiResponse.<LoginResponse>builder()
-                .success(true)
-                .message("Login successful")
-                .data(loginRes)
-                .httpStatus(HttpStatus.OK.value())
-                .build()
-        );
+        return ResponseEntity.status(HttpStatus.OK)
+                .body(ApiResponse.<LoginResponse>builder().success(true).message("Login successful")
+                        .data(loginRes).httpStatus(HttpStatus.OK.value()).build());
     }
 
     // ---------------- Register ----------------
     @PostMapping("/register")
-    public ResponseEntity<ApiResponse<User>> register(@RequestBody RegisterRequest registrationReq) {
+    public ResponseEntity<ApiResponse<User>> register(
+            @RequestBody RegisterRequest registrationReq) {
 
         User user = new User();
         user.setUsername(registrationReq.getUsername());
@@ -67,13 +63,9 @@ public class AuthController {
         // Save user
         User newUser = userService.createUser(user);
 
-        return ResponseEntity.status(HttpStatus.CREATED).body(
-            ApiResponse.<User>builder()
-                .success(true)
-                .message("User registered successfully")
-                .data(newUser)
-                .httpStatus(HttpStatus.CREATED.value())
-                .build()
-        );
+        return ResponseEntity.status(HttpStatus.CREATED)
+                .body(ApiResponse.<User>builder().success(true)
+                        .message("User registered successfully").data(newUser)
+                        .httpStatus(HttpStatus.CREATED.value()).build());
     }
 }

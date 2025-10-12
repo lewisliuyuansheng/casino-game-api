@@ -16,7 +16,7 @@ public class User {
 
     @Id
     @Column(name = "ID")
-    @GeneratedValue(strategy=GenerationType.IDENTITY)
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
     @Column(name = "USERNAME")
     private String username;
@@ -45,6 +45,7 @@ public class User {
         this.username = username;
         this.password = password;
     }
+
     public User(String username, String password, String firstName, String lastName, String role) {
         this.username = username;
         this.password = password;

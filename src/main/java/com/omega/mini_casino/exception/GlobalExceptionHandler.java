@@ -17,12 +17,9 @@ public class GlobalExceptionHandler {
     public ResponseEntity<ApiResponse<Void>> handleAllExceptions(Exception ex) {
         HttpStatus status = mapExceptionToStatus(ex);
 
-        ApiResponse<Void> response = ApiResponse.<Void>builder()
-                .success(false)
-                .message(ex.getMessage() != null ? ex.getMessage() : "Unexpected error")
-                .data(null)
-                .httpStatus(status.value())
-                .build();
+        ApiResponse<Void> response = ApiResponse.<Void>builder().success(false)
+                .message(ex.getMessage() != null ? ex.getMessage() : "Unexpected error").data(null)
+                .httpStatus(status.value()).build();
 
         return ResponseEntity.status(status).body(response);
     }
@@ -32,22 +29,32 @@ public class GlobalExceptionHandler {
      */
     private HttpStatus mapExceptionToStatus(Exception ex) {
         // Authentication exceptions
-        if (ex instanceof BadCredentialsException) return HttpStatus.UNAUTHORIZED;
-        if (ex instanceof AccountExpiredException) return HttpStatus.UNAUTHORIZED;
-        if (ex instanceof LockedException) return HttpStatus.UNAUTHORIZED;
-        if (ex instanceof DisabledException) return HttpStatus.UNAUTHORIZED;
-        if (ex instanceof CredentialsExpiredException) return HttpStatus.UNAUTHORIZED;
+        if (ex instanceof BadCredentialsException)
+            return HttpStatus.UNAUTHORIZED;
+        if (ex instanceof AccountExpiredException)
+            return HttpStatus.UNAUTHORIZED;
+        if (ex instanceof LockedException)
+            return HttpStatus.UNAUTHORIZED;
+        if (ex instanceof DisabledException)
+            return HttpStatus.UNAUTHORIZED;
+        if (ex instanceof CredentialsExpiredException)
+            return HttpStatus.UNAUTHORIZED;
 
         // Authorization exception
-        if (ex instanceof AccessDeniedException) return HttpStatus.FORBIDDEN;
+        if (ex instanceof AccessDeniedException)
+            return HttpStatus.FORBIDDEN;
 
         // JWT exceptions
-        if (ex instanceof SignatureException) return HttpStatus.UNAUTHORIZED;
-        if (ex instanceof ExpiredJwtException) return HttpStatus.UNAUTHORIZED;
+        if (ex instanceof SignatureException)
+            return HttpStatus.UNAUTHORIZED;
+        if (ex instanceof ExpiredJwtException)
+            return HttpStatus.UNAUTHORIZED;
 
         // Default mapping
-        if (ex instanceof IllegalArgumentException) return HttpStatus.BAD_REQUEST;
-        if (ex instanceof IllegalStateException) return HttpStatus.CONFLICT;
+        if (ex instanceof IllegalArgumentException)
+            return HttpStatus.BAD_REQUEST;
+        if (ex instanceof IllegalStateException)
+            return HttpStatus.CONFLICT;
 
         return HttpStatus.INTERNAL_SERVER_ERROR;
     }

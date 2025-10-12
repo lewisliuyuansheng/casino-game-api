@@ -1,8 +1,10 @@
 package com.omega.mini_casino.game;
 
 import lombok.RequiredArgsConstructor;
-import org.springframework.stereotype.Service;
 
+import org.springframework.data.domain.PageRequest;
+import org.springframework.stereotype.Service;
+import org.springframework.data.domain.*;
 import java.util.List;
 import java.util.Optional;
 
@@ -56,5 +58,18 @@ public class GameService {
             insertedCount++;
         }
         return insertedCount;
+    }
+
+    public Page<Game> getGamesByPage(int page, int size, String sortBy, String direction,
+            String filter) {
+        Sort sort = direction.equalsIgnoreCase("desc") ? Sort.by(sortBy).descending()
+                : Sort.by(sortBy).ascending();
+        Pageable pageable = PageRequest.of(page, size, sort);
+
+        if (filter != null && !filter.isEmpty()) {
+            return gameRepository.findByNameContainingIgnoreCase(filter, pageable);
+        } else {
+            return gameRepository.findAll(pageable);
+        }
     }
 }

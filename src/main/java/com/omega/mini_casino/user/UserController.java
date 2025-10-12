@@ -20,8 +20,9 @@ public class UserController {
 
 
     @ResponseBody
-    @RequestMapping(value = "/deposit",method = RequestMethod.POST)
-    public ResponseEntity deposit(HttpServletRequest request, HttpServletResponse response, @RequestBody RegisterRequest registrationReq){
+    @RequestMapping(value = "/deposit", method = RequestMethod.POST)
+    public ResponseEntity deposit(HttpServletRequest request, HttpServletResponse response,
+            @RequestBody RegisterRequest registrationReq) {
         return null;
     }
 }

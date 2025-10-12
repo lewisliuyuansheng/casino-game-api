@@ -1,4 +1,5 @@
 package com.omega.mini_casino.base;
+
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
