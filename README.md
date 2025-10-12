@@ -16,7 +16,8 @@ This project provides the REST API for Casino Games project
 - Start Rest API project
   - Run Without Debug in VSCode (Ctrl + F5)
   - Run via command line
-    - `mvn sprintboot:run`
+    - `mvn package`
+    - `mvn sprint-boot:run`
   - Result
     - Should have no error
     - API is running at localhost port 8080
@@ -32,7 +33,7 @@ This project provides the REST API for Casino Games project
 - Endpoint is "http://127.0.0.1:8080/api/games/upload"
 - Tools
   - using curl command as below
-    - `curl -X POST -F "file=@./src/main/resource/static/casinogames.json" http://127.0.0.1:8080/api/games/upload`
+    - `curl.exe -X POST -F "file=@src\main\resources\static\casinogames.json" "http://127.0.0.1:8080/api/games/upload"`
   - or using PostMan to upload games json file via api, this file has 55 gaems with images Url
     - Key = file
     - Value = select file from local machine
