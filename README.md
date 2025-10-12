@@ -22,7 +22,7 @@ This project provides the REST API for Casino Games project
     - API is running at localhost port 8080
 
 ## Verify API and Doc
-ad
+
 - API Docs can be opened via http://localhost:8080/v3/api-docs
 - Swagger UI can be opened via http://localhost:8080/swagger-ui/index.html
 
