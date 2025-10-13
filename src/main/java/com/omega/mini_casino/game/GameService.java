@@ -1,18 +1,19 @@
 package com.omega.mini_casino.game;
 
 import lombok.RequiredArgsConstructor;
-
-import org.springframework.data.domain.PageRequest;
 import org.springframework.stereotype.Service;
 import org.springframework.data.domain.*;
 import java.util.List;
 import java.util.Optional;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 @Service
 @RequiredArgsConstructor
 public class GameService {
 
     private final GameRepository gameRepository;
+    private static final Logger logger = LoggerFactory.getLogger(GameService.class);
 
     public List<Game> getAllGames() {
         return gameRepository.findAll();
@@ -65,6 +66,9 @@ public class GameService {
         Sort sort = direction.equalsIgnoreCase("desc") ? Sort.by(sortBy).descending()
                 : Sort.by(sortBy).ascending();
         Pageable pageable = PageRequest.of(page, size, sort);
+
+        logger.info("Fetching games - Page: {}, Size: {}, SortBy: {}, Direction: {}, Filter: {}",
+                page, size, sortBy, direction, filter);
 
         if (filter != null && !filter.isEmpty()) {
             return gameRepository.findByNameContainingIgnoreCase(filter, pageable);
